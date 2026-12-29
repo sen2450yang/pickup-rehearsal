@@ -1,0 +1,68 @@
+*{box-sizing:border-box}body,h1,h2,p{margin:0}
+body{font:16px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;background:#f5f7fb;color:#172032}
+[hidden]{display:none!important}a,button{font:inherit;color:inherit}button{border:1px solid #c5d0e4;border-radius:9px;display:flex;align-items:center;justify-content:center;background:white;min-height:44px;cursor:pointer;transition:color .16s,background .16s,border-color .16s,transform .16s;padding:8px 17px;font-weight:600}button:hover:not(:disabled),button:focus-visible{color:#1343c0;border-color:#173fcb;background:#f0f4ff}
+button:active:not(:disabled){transform:scale(.98)}
+button:disabled{cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #5888fd;outline-offset:3px}
+main{margin:auto;width:min(94%,820px)}
+nav,nav a,.actions,.number,#advance,#buttons,.wave,.plogo,.stacks,.stripe,.slip header,#poster footer{display:flex;align-items:center}
+nav{padding:20px 0 32px;justify-content:space-between}
+nav a{gap:12px;text-decoration:none;font-size:20px;font-weight:750}
+nav span{color:#475777;font-size:13px}
+.wave{height:32px;gap:2px;color:#0a42d8}
+.wave b{display:block;width:4px;background:currentColor;border-radius:8px}
+.number{gap:16px;font-family:Consolas,monospace;color:#1748cc;font-size:15px;font-weight:700}
+#advance{gap:6px;flex:1}
+#advance i{background:#dee5f4;display:block;height:5px;border-radius:3px;flex:1;transition:background .22s}
+#advance i.on{background:#194edb}
+main h1{font-size:clamp(25px,4.4vw,37px);line-height:1.4;margin:19px 0 10px}
+#lead{color:#4c5b75;min-height:26px}
+#card{margin:21px 0;background:white;border:1px solid #d6deeb;border-radius:14px;padding:2px 24px}
+.row{display:grid;grid-template-columns:136px minmax(0,1fr);gap:15px;align-items:center;padding:18px 0}
+.row+.row{border-top:1px solid #d9dfe9}
+.row span{color:#52617b;font-size:14px}
+.row b{font-size:18px;display:block;font-weight:600;color:#1c2b47}
+.row strong{font-size:15px;color:#1541b8}
+.row p{font-size:clamp(17px,2.9vw,22px);font-weight:580;line-height:1.6}
+.row p small{display:block;font-size:14px;font-weight:400;color:#5a6a83}
+.row:first-child p{font-weight:400;color:#4a5266}
+.memo{margin:0 -24px;padding:13px 24px;background:#ebf0f9;font-size:15px;border-radius:0 0 14px 14px}
+.memo b{color:#1340b5;margin-right:15px}
+#buttons{gap:12px}
+#buttons button{flex:1;min-height:50px}
+#buttons button.active,#next{color:#fff;background:#1445cc;border-color:#1445cc}
+#feedback{border-left:3px solid #1b45b7;margin:22px 0 0;padding:0 19px;line-height:1.75}
+#feedback h2{font-size:18px;margin-bottom:5px}
+.actions{justify-content:space-between;margin:18px 0}
+#redo{background:none;color:#40516d;font-size:14px;border:none;padding-left:1px}
+.note{margin:20px 0 36px;border-top:1px solid #d5dce7;padding-top:16px;font-size:13px;color:#63728b}
+#poster{display:none}
+#poster:target{display:block;width:1080px;height:720px;color:white;background:#1040ca;position:relative;padding:55px 66px 48px;isolation:isolate;overflow:hidden}
+#poster:target~main{display:none}
+#poster:before{content:"";position:absolute;width:840px;height:840px;right:-345px;bottom:-85px;border:90px solid #2454d8;border-radius:50%;z-index:-1;box-shadow:0 0 0 67px #1b4cd2}
+.plogo{gap:19px;font:600 22px/1 Consolas,monospace;letter-spacing:2px}
+.plogo span{margin-left:auto;letter-spacing:1px;font:18px "Microsoft YaHei UI",sans-serif}
+#poster .wave{height:44px;color:white;gap:4px}
+#poster .wave b{width:7px}
+.stacks{height:487px;justify-content:space-between;gap:24px}
+.side{margin-top:-20px}
+#poster h1{font-size:126px;line-height:1.16;letter-spacing:2px;font-weight:800}
+#poster h2{margin-top:29px;font-size:53px;line-height:1.34;font-weight:550;letter-spacing:3px}
+.slip{width:456px;transform:rotate(3deg);position:relative;border-radius:17px;padding:31px 34px 25px;background:white;color:#172239;box-shadow:0 18px 0 #cbd8ff,0 26px 35px #051e8042;margin-right:6px}
+.slip header,.stripe{justify-content:space-between}
+.slip header{border-bottom:2px dashed #cad4e6;padding-bottom:15px;font-size:33px}
+.slip i{font:650 28px/1 Consolas,monospace;color:#1c48cc}
+.layer{display:none}
+.slip small{font-size:20px;color:#5d6578;display:block;margin:15px 0 1px}
+.slip p{font-size:39px;font-weight:700;line-height:1.38;white-space:nowrap}
+.slip s{background:#ffe6e2;color:#af3421;text-decoration-thickness:3px}
+.slip mark{background:#e0eaff;color:#1241bf;border-bottom:3px solid #194edb}
+.slip .old p{color:#515b70;font-weight:450}
+.stripe{border-top:1px solid #d7ddeb;margin-top:26px;padding-top:16px;font-size:23px}
+.stripe span{font:19px Consolas,monospace;color:#546884}
+#poster footer{border-top:2px solid #7895ea;padding-top:27px;font-size:32px;letter-spacing:2px;line-height:1.2;font-weight:600;gap:31px}
+#poster footer span{border-left:2px solid #a4b9f7;padding-left:31px}
+@keyframes reveal{from{opacity:.84;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){nav,article,#feedback,#card,.row,.note,#buttons{animation:reveal .2s ease-out both}.row:nth-child(2){animation-delay:.04s}.memo{animation:reveal .16s ease-out .08s both}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important}}
+@media(max-width:640px){main{width:calc(100% - 32px)}nav{padding:16px 0 25px}nav span{font-size:12px}#card{padding:0 15px;margin:15px 0}.row{grid-template-columns:76px minmax(0,1fr);gap:10px;padding:14px 0}.row b{font-size:16px}.row span,.row p small{font-size:13px}.memo{margin:0 -15px;padding:12px 15px;font-size:14px}.memo b{margin-right:9px}#buttons{gap:8px;flex-wrap:wrap}#buttons button{font-size:14px;padding:7px;min-height:46px}#lead,#feedback{font-size:15px}.actions{margin:10px 0}}
